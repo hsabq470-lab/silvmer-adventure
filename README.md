@@ -1,1 +1,0 @@
-# silvmer-adventure
